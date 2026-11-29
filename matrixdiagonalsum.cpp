@@ -20,11 +20,11 @@ int main(){
     int rows=4;
     int cols=4;
     int n=4;
-    for(int i=0;i<rows;i++){
+   /* for(int i=0;i<rows;i++){
         for(int j=0;j<cols;j++){
     cout<<mat[i][j]<<endl;
         }
-    }
+    }*/
 
    // int n=4;
     cout<<diagonalsum(mat,n)<<endl;
